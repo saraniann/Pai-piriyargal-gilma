@@ -1,0 +1,16 @@
+<component name="ArtifactManager">
+  <artifact type="exploded-war" name="ananthan-ice-master (1):war exploded">
+    <output-path>$PROJECT_DIR$/out/artifacts/ananthan_ice_master__1__war_exploded</output-path>
+    <root id="root">
+      <element id="directory" name="WEB-INF">
+        <element id="directory" name="classes">
+          <element id="module-output" name="ananthan-ice-master (1)" />
+        </element>
+      </element>
+      <element id="javaee-facet-resources" facet="ananthan-ice-master (1)/web/Web" />
+      <element id="javaee-facet-resources" facet="ananthan-ice-master (1)/web/Web2" />
+      <element id="dir-copy" path="$PROJECT_DIR$/ananthan-ice-master/src/main/webapp" />
+      <element id="dir-copy" path="$PROJECT_DIR$/ananthan-ice-master/src/main/java" />
+    </root>
+  </artifact>
+</component>

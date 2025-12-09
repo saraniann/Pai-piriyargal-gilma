@@ -1,0 +1,18 @@
+<%@ include file="header.jsp" %>
+
+    <div class="text-center">
+        <h1>Welcome to the Ice Kacang & Cendol Shop!</h1>
+        <p>Customize your favorite Malaysian desserts and have them delivered to your doorstep.</p>
+
+        <img src="https://via.placeholder.com/800x400?text=Delicious+Ice+Kacang" alt="Ice Kacang Banner"
+            style="max-width: 100%; border-radius: 8px; margin: 2rem 0;">
+
+        <div>
+            <a href="menu.jsp" class="btn">View Menu</a>
+            <% if (currentUser==null) { %>
+                <a href="register.jsp" class="btn btn-secondary">Register Now</a>
+                <% } %>
+        </div>
+    </div>
+
+    <%@ include file="footer.jsp" %>
